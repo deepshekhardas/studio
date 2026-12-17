@@ -4,7 +4,7 @@
 9:"static/chunks/112-a7f6cf933bba2dac.js"
 a:"static/chunks/802-734d67651f972f9d.js"
 b:"static/chunks/55-abe728ad70f4f33c.js"
-c:"static/chunks/app/page-5a5805a0410c8992.js"
+c:"static/chunks/app/page-e4638896867c8bc3.js"
 d:I[9678,["112","$9","802","$a","55","$b","974","$c"],""]
 e:I[8871,["112","$9","802","$a","55","$b","974","$c"],"default"]
 f:I[142,[],"OutletBoundary"]
@@ -19,7 +19,7 @@ f:I[142,[],"OutletBoundary"]
 7:X
 8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"wrap subpage min-h-[75vh]","children":[["$","p",null,{"className":"micro","children":"404"}],["$","h1",null,{"className":"display my-8","children":"Page not found."}],["$","$Ld",null,{"href":"/","className":"pill primary","children":[["$","$Le",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]}}],"Return home"]}]]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$7"}}]]
 1:[["children",{"s":"_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Deepshekhar Das — Independent Full-Stack & AI Product Engineer"}],["$","meta","1",{"name":"description","content":"I'm Deepshekhar, an independent full-stack and AI product engineer building intelligent software, immersive interfaces, and scalable digital products."}],["$","meta","2",{"name":"author","content":"Deepshekhar Das"}],["$","link","3",{"rel":"icon","href":"/studio/icon.svg?4d7e8b532c49db26","type":"image/svg+xml","sizes":"any"}],["$","$L17","4",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$7"}},"u":"$@19","b":"pZzqg417XAsE-u8yBqpxT"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Deepshekhar Das — Independent Full-Stack & AI Product Engineer"}],["$","meta","1",{"name":"description","content":"I'm Deepshekhar, an independent full-stack and AI product engineer building intelligent software, immersive interfaces, and scalable digital products."}],["$","meta","2",{"name":"author","content":"Deepshekhar Das"}],["$","link","3",{"rel":"icon","href":"/studio/icon.svg?4d7e8b532c49db26","type":"image/svg+xml","sizes":"any"}],["$","$L17","4",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$7"}},"u":"$@19","b":"SiaUWx0riBBlOFctieWX0"}
 11:null
 19:true
 7:300
