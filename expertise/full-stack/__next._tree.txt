@@ -2,4 +2,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"full-stack","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"expertise","h":64,"c":"$Q2"}]]
-0:{"b":"SiaUWx0riBBlOFctieWX0","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"BNvaYUQLMyOlm3xZo1NgJ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
